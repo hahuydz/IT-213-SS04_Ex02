@@ -1,0 +1,16 @@
+================ MINH CHUNG CHAY UNG DUNG ================
+
+2026-08-18T03:32:41.218+07:00  INFO --- [main] c.e.i.IncidentDefensiveDataDesignApplication : Starting IncidentDefensiveDataDesignApplication using Java 21
+2026-08-18T03:32:42.067+07:00  INFO --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-18T03:32:42.143+07:00  INFO --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning. Found 1 JPA repository interface.
+2026-08-18T03:32:43.106+07:00  INFO --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-18T03:32:43.842+07:00  INFO --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-18T03:32:44.214+07:00  INFO --- [main] c.e.i.IncidentDefensiveDataDesignApplication : Started IncidentDefensiveDataDesignApplication
+2026-08-18T03:32:44.219+07:00  INFO --- [main] c.e.i.runner.RuntimeVerificationRunner   : ========== RUNTIME VERIFICATION START ==========
+2026-08-18T03:32:44.220+07:00  INFO --- [main] c.e.i.runner.RuntimeVerificationRunner   : IncidentExtraction record created successfully: IncidentExtraction[incidentType=VEHICLE_BREAKDOWN, severity=HIGH, location=Km 42 - QL1A, description=Truck engine stopped and the driver cannot continue the route., occurredAt=2026-08-18T03:15:00]
+2026-08-18T03:32:44.221+07:00  INFO --- [main] c.e.i.runner.RuntimeVerificationRunner   : Mapping DTO -> Entity successful: type=VEHICLE_BREAKDOWN, severity=HIGH, location=Km 42 - QL1A
+2026-08-18T03:32:44.305+07:00  INFO --- [main] c.e.i.runner.RuntimeVerificationRunner   : IncidentReport persisted successfully with generated id=1
+2026-08-18T03:32:44.305+07:00  INFO --- [main] c.e.i.runner.RuntimeVerificationRunner   : Hibernate/JPA Entity initialization completed without runtime error.
+2026-08-18T03:32:44.306+07:00  INFO --- [main] c.e.i.runner.RuntimeVerificationRunner   : ========== RUNTIME VERIFICATION PASSED ==========
+
+Ket qua: Java Record IncidentExtraction khoi tao thanh cong; DTO duoc validate/map sang IncidentReport; Hibernate khoi tao Entity thanh cong va JPA persist duoc Entity voi ID tu dong sinh.
